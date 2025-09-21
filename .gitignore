@@ -1,0 +1,33 @@
+# Ignore backend PHP dependencies and environment
+/backend/vendor/
+/backend/composer.lock
+/backend/.env
+/backend/*.log
+/backend/tmp/
+/backend/.cache/
+/backend/phpunit.xml
+/backend/phpunit.result.cache
+/backend/*.pdf
+
+# Ignore frontend Node dependencies and build artifacts
+/frontend/node_modules/
+/frontend/build/
+/frontend/dist/
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+
+# Common system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Miscellaneous backup and temp
+*.bak
+*.swp
+*.tmp
