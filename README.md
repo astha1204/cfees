@@ -860,3 +860,193 @@ security submit
 }
 
 .........
+
+......................................................................................................
+qrs-it  g [
+  {
+    "group_id": 2,
+    "form_name": "Request for Booking of Video Conference (VC)",
+    "form_template": {
+      "header": "Request for Booking of Video Conference (VC)",
+      "styles": {
+        "font_family": "Arial, sans-serif",
+        "font_size": "13px",
+        "header_align": "center",
+        "table_spacing": "18px",
+        "label_width": "44%",
+        "value_width": "56%",
+        "border_none": "true",
+        "label_padding": "8px 4px",
+        "value_border_bottom": "1px dotted #222",
+        "field_margin_bottom": "12px",
+        "section_title_margin": "20px 0 8px 0"
+      }
+    },
+    "pages": [
+      {
+        "title": "VC Booking Information",
+        "fields": [
+          { "name": "request_date", "type": "date", "label": "Request Date" },
+          { "name": "start_time", "type": "text", "label": "Start Time" },
+          { "name": "duration", "type": "text", "label": "Duration" },
+          { "name": "requisition_officer", "type": "text", "label": "Requisition Officer" },
+          { "name": "mobile_no", "type": "text", "label": "Mobile No. (+91)" },
+          { "name": "group", "type": "text", "label": "Group" },
+          { "name": "ext_no", "type": "text", "label": "Ext. No." },
+          { "name": "internal_attendees", "type": "number", "label": "No. of persons attending VC (Internal)" },
+          { "name": "external_attendees", "type": "number", "label": "No. of persons attending VC (External)" },
+          { "name": "subject_of_conference", "type": "textarea", "label": "Subject of Conference" },
+          { "name": "participating_lab_details", "type": "textarea", "label": "Participating Lab with contact details of person/Network Administrator" }
+        ]
+      },
+      {
+        "title": "Authorization & Office Use",
+        "fields": [
+          { "name": "ad_group_head_signature", "type": "file", "label": "AD/Group Head Signature" },
+          { "name": "officer_signature", "type": "file", "label": "Officer's Signature" },
+          { "name": "ad_qrsit_signature", "type": "file", "label": "AD QRS&IT Signature" },
+          { "name": "vc_network", "type": "text", "label": "VC Network (Office Use)" },
+          { "name": "ip_details", "type": "text", "label": "IP Details (Office Use)" }
+        ]
+      }
+    ]
+  }
+]
+.......
+qrs it h 
+[
+  {
+    "group_id": 2,
+    "form_name": "COG User Account Request Form",
+    "form_template": {
+      "header": "Controlled One-Way Gateway (COG)\nRequest Form for Creation of COG User-Account\nfor Transferring Files from CIAG Internet to DRONA\nForm No. COG-3",
+      "styles": {
+        "font_family": "Arial, sans-serif",
+        "font_size": "13px",
+        "header_align": "center",
+        "table_spacing": "18px",
+        "label_width": "44%",
+        "value_width": "56%",
+        "border_none": "true",
+        "label_padding": "8px 4px",
+        "value_border_bottom": "1px dotted #222",
+        "field_margin_bottom": "12px",
+        "section_title_margin": "20px 0 8px 0"
+      }
+    },
+    "pages": [
+      {
+        "title": "COG User Account Request Form",
+        "fields": [
+          { "name": "user_name", "type": "text", "label": "I. Name of the User" },
+          { "name": "designation", "type": "text", "label": "II. Designation" },
+          { "name": "division_group", "type": "text", "label": "III. Division/Group" },
+          { "name": "room_no", "type": "text", "label": "Room No." },
+          { "name": "lab", "type": "text", "label": "IV. Lab" },
+          { "name": "drdo_internet_mail_id", "type": "email", "label": "V. DRDO Internet Mail-id" },
+          { "name": "drona_mail_id", "type": "email", "label": "VI. DRONA Mail-id" },
+          { "name": "contact_no_mobile", "type": "text", "label": "VII. Contact No. (M)" },
+          { "name": "contact_no_office", "type": "text", "label": "Contact No. (O)" },
+          { 
+            "name": "notes", 
+            "type": "text", 
+            "label": "Note:\n1. All fields in the form should be filled completely and the form should be duly approved.\n2. HQ users may submit the approved form directly to DIT&CS, whereas lab users may submit the form to lab ISO. Lab ISO send the scanned copy through mail to DRONA email-id of the concerned hardgom\n3. COG user-id account details would be mailed to the user at his/her DRONA email-id.\n4. Submission Time: 1000 to 1700 Hours (Working Days).\n5. Processing Time: within 3-4 minutes after file submission.\n6. MSWord, PowerPoint, PDF & Text Files are supported presently.",
+            "readonly": true,
+            "default": ""
+          },
+          { "name": "user_signature", "type": "file", "label": "(User Signature)" },
+          { "name": "submission_date", "type": "date", "label": "Date:" },
+          { "name": "division_head_signature", "type": "file", "label": "(Signature of Division Head/Director)" },
+          { 
+            "name": "from_iso", 
+            "type": "text", 
+            "label": "From",
+            "readonly": true,
+            "default": "ISO of the Lab"
+          },
+          { 
+            "name": "to_cog", 
+            "type": "text", 
+            "label": "To",
+            "readonly": true,
+            "default": "COG Administrator\nOpp Room 150,\nDIT&CS, DRDO HQ"
+          },
+          { "name": "cog_user_id", "type": "text", "label": "COG User Id:" },
+          { "name": "cog_administrator_signature", "type": "file", "label": "COG Administrator" },
+          { 
+            "name": "lan_admin_instruction", 
+            "type": "text", 
+            "label": "LAN Administration, Installation of Winscp Utility at user's CIAG Internet PC",
+            "readonly": true,
+            "default": ""
+          },
+          { "name": "ditcs_signature", "type": "file", "label": "DIT&CS" },
+          { "name": "admin_date", "type": "date", "label": "Date" }
+        ]
+      }
+    ]
+  }
+]
+
+.........
+qrs it i
+
+[
+  {
+    "group_id": 2,
+    "form_name": "Registration Form for CFEES e-Portal",
+    "form_template": {
+      "header": "Registration Form for CFEES e-Portal",
+      "styles": {
+        "font_family": "Arial, sans-serif",
+        "font_size": "13px",
+        "header_align": "center",
+        "table_spacing": "18px",
+        "label_width": "44%",
+        "value_width": "56%",
+        "border_none": "true",
+        "label_padding": "8px 4px",
+        "value_border_bottom": "1px dotted #222",
+        "field_margin_bottom": "12px",
+        "section_title_margin": "20px 0 8px 0"
+      }
+    },
+    "pages": [
+      {
+        "title": "Registration Form for CFEES e-Portal",
+        "fields": [
+          { "name": "form_date", "type": "date", "label": "Date:" },
+          { "name": "employee_name", "type": "text", "label": "1. Employee Name:" },
+          { "name": "designation", "type": "text", "label": "2. Designation:" },
+          { "name": "cadre_type", "type": "text", "label": "3. Cadre Type:\n4. (DRDS/DRTC/Admin Allied/other)" },
+          { "name": "email_id", "type": "email", "label": "5. Email ID:\n6. (DRONA/Internet)" },
+          { "name": "group", "type": "text", "label": "7. Group:" },
+          { "name": "gender", "type": "select", "label": "8. Gender:", "options": ["Male", "Female", "Other"] },
+          { "name": "date_of_birth", "type": "date", "label": "9. Date of Birth:" },
+          { "name": "official_telephone", "type": "text", "label": "10. Official Telephone Number/ Intercom:" },
+          { "name": "mobile_number", "type": "text", "label": "11. Mobile Number:" },
+          { "name": "user_name_bio_metric", "type": "text", "label": "12. User Name / Bio Metric Attendance ID:" },
+          { "name": "leave_recommending_officer", "type": "text", "label": "13. Leave Recommending Officer Name (For Mayurpankh only)" },
+          { "name": "leave_sanctioning_officer", "type": "text", "label": "14. Leave Sanctioning Officer (For Mayurpankh only)" },
+          { "name": "user_signature", "type": "file", "label": "(User Signature)" },
+          { 
+            "name": "group_head_ad", 
+            "type": "text", 
+            "label": "Group Head/AD",
+            "readonly": true,
+            "default": ""
+          },
+          { 
+            "name": "to_ad_qrs_it", 
+            "type": "text", 
+            "label": "To:\nAD QRS&IT",
+            "readonly": true,
+            "default": "AD QRS&IT"
+          }
+        ]
+      }
+    ]
+  }
+]
+......
+
